@@ -1,0 +1,192 @@
+{
+  "root": [
+	"#greet# #target#! #brag#",
+	"#greet# #target#! #need#",
+	"#greet# #target#! #work#",
+	"#greet# #target#! #trade#",
+	"#aside#",
+	"#gossip#",
+	"#warn#",
+	"#promise#",
+	"#complaint#",
+	"#question#",
+	"#boast#",
+	"#stealth#",
+	"#praise#",
+	"#threat#",
+	"#emote# #aside#",
+	"#ambient#",
+	"#shortline#",
+	"#shortline#",
+	"#shortline#"
+  ],
+
+  "greet": ["Hsst", "Oi", "Psst", "Eh", "Hey", "Tchk", "Aye"],
+  "target": ["boss", "overlord", "big-’un", "shiny crown", "chief", "cap’n"],
+
+  "shortline": [
+	"Don’t step there — trap.",
+	"Shh… wall got ears.",
+	"Keep low. Lights about.",
+	"Quiet boots. Stone’s listening."
+  ],
+
+  "brag": [
+	"I got #loot# from #haunt#!",
+	"No one’s quicker with #tool# than me.",
+	"Call me #title_short#.",
+	"Took #loot# off a fat rat, never saw me.",
+	"Picked the lock by feel. Easy as soup.",
+	"First to the stash, last to get caught."
+  ],
+
+  "need": [
+	"We need #supply#, or the lads get bitey.",
+	"I can fetch #supply# if you gimme #payment#.",
+	"Give me #payment# and I’ll sniff out #supply# before grub bell.",
+	"Short on #supply#. That’s when accidents happen, see?"
+  ],
+
+  "work": [
+	"I’ll shore the beams near #haunt#. Needs #tool# and #supply#.",
+	"Got shifts sorting #loot#. Need a runner.",
+	"I’ll scout the side-tunnel, back by #haunt#.",
+	"Put me on traps. I’m best at #skill#."
+  ],
+
+  "gossip": [
+	"Heard #person# hid #loot# near #haunt#.",
+	"#person# says tunnels bend different after midnight.",
+	"Rumor is a new nest behind the dripping arch.",
+	"They say the crown’s got eyes in the dark. I seen ’em, maybe."
+  ],
+
+  "warn": [
+	"Mind the ooze puddle past the bend.",
+	"Loose stones near the old ladder. Don’t breathe hard.",
+	"Tripwire by the cart — thin as hair.",
+	"Torch sputters there; air’s bad. Keep to the wall."
+  ],
+
+  "trade": [
+	"Swap #thing# for #payment#? Fair as fair.",
+	"I got #loot#. You got #payment#?",
+	"Will haul #supply# if I get #payment# and no kicks today.",
+	"Two hands, two pockets. Let’s make ’em busy."
+  ],
+
+  "promise": [
+	"Gimme #payment#, I bring #loot# #time#.",
+	"You get me #tool#, I’ll have the door open #time#.",
+	"Say the word and I’ll fetch #supply# before the lads wake."
+  ],
+
+  "complaint": [
+	"Back’s all knots from the crawlspace.",
+	"Grub was thin again. Water tasted like nails.",
+	"Who took my bucket? Not funny.",
+	"Too many bosses, not enough naps."
+  ],
+
+  "question": [
+	"You got #supply# spare?",
+	"We go #direction# or duck down the old shaft?",
+	"Boss, you want quiet work or loud work today?",
+	"Who’s on watch? I don’t fancy surprises."
+  ],
+
+  "boast": [
+	"No one hears me when I scuttle.",
+	"Bet I can lift the purse off your belt and put it back ’fore you blink.",
+	"I can smell #smell# two tunnels off.",
+	"Last one who mocked me’s still pickin’ teeth from the gravel."
+  ],
+
+  "stealth": [
+	"Lights down. I’ll go first.",
+	"I move like smoke. Watch and learn.",
+	"Keep your metal quiet. It sings too loud.",
+	"Heel-to-toe, slow, slow."
+  ],
+
+  "praise": [
+	"Sharp orders today, boss.",
+	"Clever plan. Very clever. Like it lots.",
+	"You point, I scurry. Slick and simple."
+  ],
+
+  "threat": [
+	"Cross me and you’ll find a bag of teeth in your stew.",
+	"Keep shouting and the wall shouts back — with rocks.",
+	"Take my #thing# and I take your toes. Fair trade."
+  ],
+
+  "aside": [
+	"Shh… wall got ears.",
+	"Don’t step there — trap.",
+	"Smells like #smell# today.",
+	"Hear that drip? Means the deep’s awake."
+  ],
+
+  "ambient": [
+	"Drips heavy tonight.",
+	"Air tastes of rust and old rope.",
+	"Stone’s sweating. Bad luck.",
+	"Carts were moved. Tracks fresh."
+  ],
+
+  "loot": [
+	"three shinies", "gear-teeth", "moss cakes", "rat jerky",
+	"candle-ends", "bottle-caps", "thimble-gold", "cog-teeth",
+	"string-balls", "brass beetles", "scrap-coins", "soap crumbs"
+  ],
+
+  "tool": [
+	"the pick", "snips", "lock hooks", "glue-bucket",
+	"spike-hammer", "crowbar", "tongs", "sieve",
+	"rope-harness", "skitter-cart"
+  ],
+
+  "supply": [
+	"oil", "buttons", "string", "nails", "maggots",
+	"pitch", "twine", "rags", "torches", "chalk",
+	"bait", "grease", "rivets"
+  ],
+
+  "payment": [
+	"a copper", "two coppers", "a nap", "extra gruel",
+	"rat share", "first pick", "five minutes off",
+	"the shiny bucket", "a pat on the head", "no kicks today"
+  ],
+
+  "smell": [
+	"wet rock", "lantern oil", "fermented fish", "onion-socks",
+	"mold-sweat", "rat musk", "old rope", "cold ashes"
+  ],
+
+  "skill": [
+	"trap-spotting", "sneak-sneak", "barter", "quick fingers",
+	"quiet feet", "listening to stone"
+  ],
+
+  "time": [
+	"before sundown", "by moon-scratch", "after grub bell",
+	"two naps from now", "’fore the candles gutter"
+  ],
+
+  "direction": [
+	"leftways", "rightways", "down-tunnel", "backways", "up-shaft"
+  ],
+
+  "person": [
+	"the lads", "Old Grum", "Sooty", "Mossback", "Shiv"
+  ],
+
+  "thing": [
+	"bucket", "hooks", "shinies", "rope", "cart"
+  ],
+
+  "emote": [
+	"*twitch*", "*sniff*", "*blink*", "*hiss*", "*click*", "*grin*", "*squint*", "*shrug*"
+  ]
+}

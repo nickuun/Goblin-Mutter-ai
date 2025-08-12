@@ -1,0 +1,26 @@
+{
+  "root": [
+    "#greet# #target#! #brag#",
+    "#greet# #target#! #need#",
+    "#aside#"
+  ],
+  "greet": ["Hsst", "Oi", "Psst", "Eh", "Hey"],
+  "target": ["boss", "overlord", "big-’un", "shiny crown"],
+  "brag": [
+    "I got #loot# from #haunt#!",
+    "No one’s quicker with #tool# than me.",
+    "Call me #title_short#."
+  ],
+  "need": [
+    "We need #supply#, or the lads get bitey.",
+    "I can fetch #supply# if you gimme #payment#."
+  ],
+  "aside": ["Shh… wall got ears.", "Don’t step there — trap.", "Smells like #smell# today."],
+  "loot": ["three shinies", "gear-teeth", "moss cakes", "rat jerky"],
+  "tool": ["the pick", "snips", "lock hooks", "glue-bucket"],
+  "supply": ["oil", "buttons", "string", "nails", "maggots"],
+  "payment": ["a copper", "a nap", "extra gruel", "the shiny bucket"],
+  "smell": ["wet rock", "lantern oil", "fermented fish", "onion-socks"],
+  "emote": ["*twitch*", "*sniff*", "*blink*", "*hiss*", "*click*", "*grin*", "*squint*", "*shrug*"],
+  "thing": ["bucket", "hooks", "shinies", "rope", "cart"]
+}
